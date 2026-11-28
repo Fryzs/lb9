@@ -96,9 +96,9 @@
             pictureBox1.Size = new Size(91, 101);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
-            pictureBox1.DragDrop += pictureBox8_DragDrop;
-            pictureBox1.DragOver += pictureBox8_DragOver;
-            pictureBox1.MouseDown += pictureBox8_MouseDown;
+            pictureBox1.DragDrop += Cell_DragDrop;
+            pictureBox1.DragOver += Cell_DragOver;
+            pictureBox1.MouseDown += Cell_MouseDown;
             // 
             // pictureBox4
             // 
@@ -111,9 +111,9 @@
             pictureBox4.Size = new Size(101, 101);
             pictureBox4.TabIndex = 3;
             pictureBox4.TabStop = false;
-            pictureBox4.DragDrop += pictureBox8_DragDrop;
-            pictureBox4.DragOver += pictureBox8_DragOver;
-            pictureBox4.MouseDown += pictureBox8_MouseDown;
+            pictureBox4.DragDrop += Cell_DragDrop;
+            pictureBox4.DragOver += Cell_DragOver;
+            pictureBox4.MouseDown += Cell_MouseDown;
             // 
             // pictureBox8
             // 
@@ -126,10 +126,9 @@
             pictureBox8.TabIndex = 7;
             pictureBox8.TabStop = false;
             pictureBox8.Tag = "1";
-            pictureBox8.Click += pictureBox8_Click;
-            pictureBox8.DragDrop += pictureBox8_DragDrop;
-            pictureBox8.DragOver += pictureBox8_DragOver;
-            pictureBox8.MouseDown += pictureBox8_MouseDown;
+            pictureBox8.DragDrop += Cell_DragDrop;
+            pictureBox8.DragOver += Cell_DragOver;
+            pictureBox8.MouseDown += Cell_MouseDown;
             // 
             // pictureBox2
             // 
@@ -142,9 +141,9 @@
             pictureBox2.Size = new Size(101, 101);
             pictureBox2.TabIndex = 10;
             pictureBox2.TabStop = false;
-            pictureBox2.DragDrop += pictureBox8_DragDrop;
-            pictureBox2.DragOver += pictureBox8_DragOver;
-            pictureBox2.MouseDown += pictureBox8_MouseDown;
+            pictureBox2.DragDrop += Cell_DragDrop;
+            pictureBox2.DragOver += Cell_DragOver;
+            pictureBox2.MouseDown += Cell_MouseDown;
             // 
             // pictureBox3
             // 
@@ -157,9 +156,9 @@
             pictureBox3.Size = new Size(101, 101);
             pictureBox3.TabIndex = 11;
             pictureBox3.TabStop = false;
-            pictureBox3.DragDrop += pictureBox8_DragDrop;
-            pictureBox3.DragOver += pictureBox8_DragOver;
-            pictureBox3.MouseDown += pictureBox8_MouseDown;
+            pictureBox3.DragDrop += Cell_DragDrop;
+            pictureBox3.DragOver += Cell_DragOver;
+            pictureBox3.MouseDown += Cell_MouseDown;
             // 
             // pictureBox5
             // 
@@ -172,9 +171,9 @@
             pictureBox5.Size = new Size(101, 101);
             pictureBox5.TabIndex = 12;
             pictureBox5.TabStop = false;
-            pictureBox5.DragDrop += pictureBox8_DragDrop;
-            pictureBox5.DragOver += pictureBox8_DragOver;
-            pictureBox5.MouseDown += pictureBox8_MouseDown;
+            pictureBox5.DragDrop += Cell_DragDrop;
+            pictureBox5.DragOver += Cell_DragOver;
+            pictureBox5.MouseDown += Cell_MouseDown;
             // 
             // pictureBox6
             // 
@@ -187,9 +186,9 @@
             pictureBox6.Size = new Size(101, 101);
             pictureBox6.TabIndex = 13;
             pictureBox6.TabStop = false;
-            pictureBox6.DragDrop += pictureBox8_DragDrop;
-            pictureBox6.DragOver += pictureBox8_DragOver;
-            pictureBox6.MouseDown += pictureBox8_MouseDown;
+            pictureBox6.DragDrop += Cell_DragDrop;
+            pictureBox6.DragOver += Cell_DragOver;
+            pictureBox6.MouseDown += Cell_MouseDown;
             // 
             // pictureBox12
             // 
@@ -202,9 +201,9 @@
             pictureBox12.Size = new Size(101, 101);
             pictureBox12.TabIndex = 16;
             pictureBox12.TabStop = false;
-            pictureBox12.DragDrop += pictureBox8_DragDrop;
-            pictureBox12.DragOver += pictureBox8_DragOver;
-            pictureBox12.MouseDown += pictureBox8_MouseDown;
+            pictureBox12.DragDrop += Cell_DragDrop;
+            pictureBox12.DragOver += Cell_DragOver;
+            pictureBox12.MouseDown += Cell_MouseDown;
             // 
             // pictureBox13
             // 
@@ -217,9 +216,9 @@
             pictureBox13.Size = new Size(101, 101);
             pictureBox13.TabIndex = 17;
             pictureBox13.TabStop = false;
-            pictureBox13.DragDrop += pictureBox8_DragDrop;
-            pictureBox13.DragOver += pictureBox8_DragOver;
-            pictureBox13.MouseDown += pictureBox8_MouseDown;
+            pictureBox13.DragDrop += Cell_DragDrop;
+            pictureBox13.DragOver += Cell_DragOver;
+            pictureBox13.MouseDown += Cell_MouseDown;
             // 
             // pictureBox14
             // 
@@ -232,9 +231,9 @@
             pictureBox14.Size = new Size(101, 101);
             pictureBox14.TabIndex = 18;
             pictureBox14.TabStop = false;
-            pictureBox14.DragDrop += pictureBox8_DragDrop;
-            pictureBox14.DragOver += pictureBox8_DragOver;
-            pictureBox14.MouseDown += pictureBox8_MouseDown;
+            pictureBox14.DragDrop += Cell_DragDrop;
+            pictureBox14.DragOver += Cell_DragOver;
+            pictureBox14.MouseDown += Cell_MouseDown;
             // 
             // pictureBox15
             // 
@@ -247,9 +246,9 @@
             pictureBox15.Size = new Size(101, 101);
             pictureBox15.TabIndex = 19;
             pictureBox15.TabStop = false;
-            pictureBox15.DragDrop += pictureBox8_DragDrop;
-            pictureBox15.DragOver += pictureBox8_DragOver;
-            pictureBox15.MouseDown += pictureBox8_MouseDown;
+            pictureBox15.DragDrop += Cell_DragDrop;
+            pictureBox15.DragOver += Cell_DragOver;
+            pictureBox15.MouseDown += Cell_MouseDown;
             // 
             // pictureBox16
             // 
@@ -262,9 +261,9 @@
             pictureBox16.Size = new Size(101, 101);
             pictureBox16.TabIndex = 20;
             pictureBox16.TabStop = false;
-            pictureBox16.DragDrop += pictureBox8_DragDrop;
-            pictureBox16.DragOver += pictureBox8_DragOver;
-            pictureBox16.MouseDown += pictureBox8_MouseDown;
+            pictureBox16.DragDrop += Cell_DragDrop;
+            pictureBox16.DragOver += Cell_DragOver;
+            pictureBox16.MouseDown += Cell_MouseDown;
             // 
             // pictureBox17
             // 
@@ -277,9 +276,9 @@
             pictureBox17.Size = new Size(101, 101);
             pictureBox17.TabIndex = 21;
             pictureBox17.TabStop = false;
-            pictureBox17.DragDrop += pictureBox8_DragDrop;
-            pictureBox17.DragOver += pictureBox8_DragOver;
-            pictureBox17.MouseDown += pictureBox8_MouseDown;
+            pictureBox17.DragDrop += Cell_DragDrop;
+            pictureBox17.DragOver += Cell_DragOver;
+            pictureBox17.MouseDown += Cell_MouseDown;
             // 
             // pictureBox18
             // 
@@ -292,9 +291,9 @@
             pictureBox18.Size = new Size(101, 101);
             pictureBox18.TabIndex = 22;
             pictureBox18.TabStop = false;
-            pictureBox18.DragDrop += pictureBox8_DragDrop;
-            pictureBox18.DragOver += pictureBox8_DragOver;
-            pictureBox18.MouseDown += pictureBox8_MouseDown;
+            pictureBox18.DragDrop += Cell_DragDrop;
+            pictureBox18.DragOver += Cell_DragOver;
+            pictureBox18.MouseDown += Cell_MouseDown;
             // 
             // pictureBox19
             // 
@@ -307,9 +306,9 @@
             pictureBox19.Size = new Size(101, 101);
             pictureBox19.TabIndex = 23;
             pictureBox19.TabStop = false;
-            pictureBox19.DragDrop += pictureBox8_DragDrop;
-            pictureBox19.DragOver += pictureBox8_DragOver;
-            pictureBox19.MouseDown += pictureBox8_MouseDown;
+            pictureBox19.DragDrop += Cell_DragDrop;
+            pictureBox19.DragOver += Cell_DragOver;
+            pictureBox19.MouseDown += Cell_MouseDown;
             // 
             // pictureBox9
             // 
@@ -322,9 +321,9 @@
             pictureBox9.TabIndex = 24;
             pictureBox9.TabStop = false;
             pictureBox9.Tag = "1";
-            pictureBox9.DragDrop += pictureBox8_DragDrop;
-            pictureBox9.DragOver += pictureBox8_DragOver;
-            pictureBox9.MouseDown += pictureBox8_MouseDown;
+            pictureBox9.DragDrop += Cell_DragDrop;
+            pictureBox9.DragOver += Cell_DragOver;
+            pictureBox9.MouseDown += Cell_MouseDown;
             // 
             // pictureBox10
             // 
@@ -337,9 +336,9 @@
             pictureBox10.TabIndex = 25;
             pictureBox10.TabStop = false;
             pictureBox10.Tag = "1";
-            pictureBox10.DragDrop += pictureBox8_DragDrop;
-            pictureBox10.DragOver += pictureBox8_DragOver;
-            pictureBox10.MouseDown += pictureBox8_MouseDown;
+            pictureBox10.DragDrop += Cell_DragDrop;
+            pictureBox10.DragOver += Cell_DragOver;
+            pictureBox10.MouseDown += Cell_MouseDown;
             // 
             // pictureBox20
             // 
@@ -352,9 +351,9 @@
             pictureBox20.TabIndex = 26;
             pictureBox20.TabStop = false;
             pictureBox20.Tag = "1";
-            pictureBox20.DragDrop += pictureBox8_DragDrop;
-            pictureBox20.DragOver += pictureBox8_DragOver;
-            pictureBox20.MouseDown += pictureBox8_MouseDown;
+            pictureBox20.DragDrop += Cell_DragDrop;
+            pictureBox20.DragOver += Cell_DragOver;
+            pictureBox20.MouseDown += Cell_MouseDown;
             // 
             // pictureBox21
             // 
@@ -367,9 +366,9 @@
             pictureBox21.TabIndex = 27;
             pictureBox21.TabStop = false;
             pictureBox21.Tag = "1";
-            pictureBox21.DragDrop += pictureBox8_DragDrop;
-            pictureBox21.DragOver += pictureBox8_DragOver;
-            pictureBox21.MouseDown += pictureBox8_MouseDown;
+            pictureBox21.DragDrop += Cell_DragDrop;
+            pictureBox21.DragOver += Cell_DragOver;
+            pictureBox21.MouseDown += Cell_MouseDown;
             // 
             // pictureBox22
             // 
@@ -382,9 +381,9 @@
             pictureBox22.TabIndex = 28;
             pictureBox22.TabStop = false;
             pictureBox22.Tag = "1";
-            pictureBox22.DragDrop += pictureBox8_DragDrop;
-            pictureBox22.DragOver += pictureBox8_DragOver;
-            pictureBox22.MouseDown += pictureBox8_MouseDown;
+            pictureBox22.DragDrop += Cell_DragDrop;
+            pictureBox22.DragOver += Cell_DragOver;
+            pictureBox22.MouseDown += Cell_MouseDown;
             // 
             // pictureBox23
             // 
@@ -397,9 +396,9 @@
             pictureBox23.TabIndex = 29;
             pictureBox23.TabStop = false;
             pictureBox23.Tag = "1";
-            pictureBox23.DragDrop += pictureBox8_DragDrop;
-            pictureBox23.DragOver += pictureBox8_DragOver;
-            pictureBox23.MouseDown += pictureBox8_MouseDown;
+            pictureBox23.DragDrop += Cell_DragDrop;
+            pictureBox23.DragOver += Cell_DragOver;
+            pictureBox23.MouseDown += Cell_MouseDown;
             // 
             // pictureBox24
             // 
@@ -412,9 +411,9 @@
             pictureBox24.TabIndex = 30;
             pictureBox24.TabStop = false;
             pictureBox24.Tag = "1";
-            pictureBox24.DragDrop += pictureBox8_DragDrop;
-            pictureBox24.DragOver += pictureBox8_DragOver;
-            pictureBox24.MouseDown += pictureBox8_MouseDown;
+            pictureBox24.DragDrop += Cell_DragDrop;
+            pictureBox24.DragOver += Cell_DragOver;
+            pictureBox24.MouseDown += Cell_MouseDown;
             // 
             // pictureBox25
             // 
@@ -427,10 +426,9 @@
             pictureBox25.TabIndex = 31;
             pictureBox25.TabStop = false;
             pictureBox25.Tag = "1";
-            pictureBox25.Click += pictureBox25_Click;
-            pictureBox25.DragDrop += pictureBox8_DragDrop;
-            pictureBox25.DragOver += pictureBox8_DragOver;
-            pictureBox25.MouseDown += pictureBox8_MouseDown;
+            pictureBox25.DragDrop += Cell_DragDrop;
+            pictureBox25.DragOver += Cell_DragOver;
+            pictureBox25.MouseDown += Cell_MouseDown;
             // 
             // pictureBox26
             // 
@@ -443,9 +441,9 @@
             pictureBox26.TabIndex = 32;
             pictureBox26.TabStop = false;
             pictureBox26.Tag = "1";
-            pictureBox26.DragDrop += pictureBox8_DragDrop;
-            pictureBox26.DragOver += pictureBox8_DragOver;
-            pictureBox26.MouseDown += pictureBox8_MouseDown;
+            pictureBox26.DragDrop += Cell_DragDrop;
+            pictureBox26.DragOver += Cell_DragOver;
+            pictureBox26.MouseDown += Cell_MouseDown;
             // 
             // pictureBox27
             // 
@@ -458,9 +456,9 @@
             pictureBox27.TabIndex = 33;
             pictureBox27.TabStop = false;
             pictureBox27.Tag = "1";
-            pictureBox27.DragDrop += pictureBox8_DragDrop;
-            pictureBox27.DragOver += pictureBox8_DragOver;
-            pictureBox27.MouseDown += pictureBox8_MouseDown;
+            pictureBox27.DragDrop += Cell_DragDrop;
+            pictureBox27.DragOver += Cell_DragOver;
+            pictureBox27.MouseDown += Cell_MouseDown;
             // 
             // pictureBox28
             // 
@@ -473,9 +471,9 @@
             pictureBox28.TabIndex = 34;
             pictureBox28.TabStop = false;
             pictureBox28.Tag = "1";
-            pictureBox28.DragDrop += pictureBox8_DragDrop;
-            pictureBox28.DragOver += pictureBox8_DragOver;
-            pictureBox28.MouseDown += pictureBox8_MouseDown;
+            pictureBox28.DragDrop += Cell_DragDrop;
+            pictureBox28.DragOver += Cell_DragOver;
+            pictureBox28.MouseDown += Cell_MouseDown;
             // 
             // pictureBox29
             // 
@@ -488,9 +486,9 @@
             pictureBox29.TabIndex = 35;
             pictureBox29.TabStop = false;
             pictureBox29.Tag = "1";
-            pictureBox29.DragDrop += pictureBox8_DragDrop;
-            pictureBox29.DragOver += pictureBox8_DragOver;
-            pictureBox29.MouseDown += pictureBox8_MouseDown;
+            pictureBox29.DragDrop += Cell_DragDrop;
+            pictureBox29.DragOver += Cell_DragOver;
+            pictureBox29.MouseDown += Cell_MouseDown;
             // 
             // Form1
             // 

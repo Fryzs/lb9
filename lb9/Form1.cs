@@ -1,104 +1,63 @@
-using System.Windows.Forms;
-
-namespace lb9
+﻿namespace lb9
 {
+    /// <summary>
+    /// Головоломка: картинки в клітинках (PictureBox) міняються місцями
+    /// перетягуванням. Перемога — коли клітинки 3, 4 і 5 мають теги 1, 2 і 3.
+    /// </summary>
     public partial class Form1 : Form
     {
+        // Клітинка, з якої почали перетягування (null — перетягування не з нашої форми).
+        private PictureBox? dragSource;
+
         public Form1()
         {
             InitializeComponent();
         }
-        object Source;
-        private void pictureBox8_MouseDown(object sender, MouseEventArgs e)
-        {
-            if (e.Button == MouseButtons.Left)
-            {
-                Source = sender;
-                DataObject data = new DataObject();
-                data.SetData(typeof(Image), ((PictureBox)sender).BackgroundImage);
-                data.SetData(typeof(string), ((PictureBox)sender).Tag?.ToString());
-
-                ((PictureBox)sender).DoDragDrop(data, DragDropEffects.Copy);
-
-            }
-        }
-
-        private void pictureBox8_DragOver(object sender, DragEventArgs e)
-        {
-            if (e.Data.GetDataPresent(typeof(Image)) || e.Data.GetDataPresent(typeof(string)))
-            {
-                e.Effect = DragDropEffects.Copy;
-            }
-            else
-            {
-                e.Effect = DragDropEffects.None;
-            }
-        }
-
-        private void pictureBox8_DragDrop(object sender, DragEventArgs e)
-        {
-            Image tmpColor = ((PictureBox)sender).BackgroundImage;
-            object tmpTag = ((PictureBox)sender).Tag;
-            if (e.Data.GetDataPresent(typeof(Image)))
-            {
-                ((PictureBox)sender).BackgroundImage = (Image)e.Data.GetData(typeof(Image));
-            }
-
-            if (e.Data.GetDataPresent(typeof(string)))
-            {
-                ((PictureBox)sender).Tag = (string)e.Data.GetData(typeof(string)); // �������� �� ������������ ���
-            }
-            ((PictureBox)Source).BackgroundImage = tmpColor;
-            ((PictureBox)Source).Tag = tmpTag;
-
-            if (Convert.ToInt32(pictureBox3.Tag) == 1 && Convert.ToInt32(pictureBox4.Tag) == 2 && Convert.ToInt32(pictureBox5.Tag) == 3)
-            {
-                MessageBox.Show("��������");
-            }
-        }
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            pictureBox1.AllowDrop = true;
-            pictureBox2.AllowDrop = true;
-            pictureBox3.AllowDrop = true;
-            pictureBox4.AllowDrop = true;
-            pictureBox5.AllowDrop = true;
-            pictureBox6.AllowDrop = true;
-            pictureBox8.AllowDrop = true;
-            pictureBox9.AllowDrop = true;
-            pictureBox10.AllowDrop = true;
-            pictureBox12.AllowDrop = true;
-            pictureBox13.AllowDrop = true;
-            pictureBox14.AllowDrop = true;
-            pictureBox15.AllowDrop = true;
-            pictureBox16.AllowDrop = true;
-            pictureBox17.AllowDrop = true;
-            pictureBox18.AllowDrop = true;
-            pictureBox19.AllowDrop = true;
-            pictureBox20.AllowDrop = true;
-            pictureBox21.AllowDrop = true;
-            pictureBox22.AllowDrop = true;
-            pictureBox23.AllowDrop = true;
-            pictureBox24.AllowDrop = true;
-            pictureBox25.AllowDrop = true;
-            pictureBox26.AllowDrop = true;
-            pictureBox27.AllowDrop = true;
-            pictureBox28.AllowDrop = true;
-            pictureBox29.AllowDrop = true;
-
-
-
+            // Раніше тут вручну перелічувалися всі 27 клітинок.
+            foreach (var cell in Controls.OfType<PictureBox>())
+                cell.AllowDrop = true;
         }
 
-        private void pictureBox8_Click(object sender, EventArgs e)
+        private void Cell_MouseDown(object sender, MouseEventArgs e)
         {
+            if (e.Button != MouseButtons.Left || sender is not PictureBox cell) return;
 
+            dragSource = cell;
+            var data = new DataObject();
+            if (cell.BackgroundImage != null)
+                data.SetData(typeof(Image), cell.BackgroundImage);
+            data.SetData(typeof(string), cell.Tag?.ToString() ?? "");
+
+            cell.DoDragDrop(data, DragDropEffects.Copy);
+            dragSource = null;
         }
 
-        private void pictureBox25_Click(object sender, EventArgs e)
+        private void Cell_DragOver(object sender, DragEventArgs e)
         {
-
+            // Приймаємо лише перетягування між клітинками цієї форми: текст чи
+            // файл ззовні раніше "мінявся" з клітинкою від попереднього перетягування.
+            e.Effect = dragSource != null ? DragDropEffects.Copy : DragDropEffects.None;
         }
+
+        private void Cell_DragDrop(object sender, DragEventArgs e)
+        {
+            if (dragSource == null || sender is not PictureBox target || target == dragSource) return;
+
+            // Обмін картинками й тегами між двома клітинками.
+            (target.BackgroundImage, dragSource.BackgroundImage) = (dragSource.BackgroundImage, target.BackgroundImage);
+            (target.Tag, dragSource.Tag) = (dragSource.Tag, target.Tag);
+
+            if (IsSolved())
+                MessageBox.Show(this, "Перемога", "lb9", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private bool IsSolved() =>
+            TagValue(pictureBox3) == 1 && TagValue(pictureBox4) == 2 && TagValue(pictureBox5) == 3;
+
+        private static int TagValue(PictureBox cell) =>
+            int.TryParse(cell.Tag?.ToString(), out int value) ? value : 0;
     }
 }
