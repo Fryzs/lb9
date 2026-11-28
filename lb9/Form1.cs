@@ -12,6 +12,7 @@
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
         }
 
         private void Form1_Load(object sender, EventArgs e)
